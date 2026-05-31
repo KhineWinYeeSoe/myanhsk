@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HSK Grammar and Vocabulary — Madmi Myanmar HSK Flashcards</title>
+  <meta name="description" content="11,000 words across HSK 1–9 with Burmese, English, pinyin. Flashcard app, grammar and vocabulary books."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR (shared across all pages)
+============================================================ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" onclick="showPage('homePage'); return false;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d3be8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      <span>HSK Grammar and Vocabulary</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#" class="nav-link" id="navMyOrders" onclick="showPage('shopPage'); return false;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+        Account
+      </a>
+      <button class="btn-lang" id="langToggle">EN</button>
+      <button class="btn-icon" data-open-modal>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================
+     HOME PAGE
+============================================================ -->
+<div class="page-section" id="homePage">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-diamond">
+        <div class="diamond-shape"><span class="diamond-text">HSK</span></div>
+      </div>
+      <div class="badge badge-purple">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        HSK 2026 LATEST
+      </div>
+      <h1 class="hero-title">Madmi Myanmar HSK Flashcards,<br/>Grammar &amp; Vocabulary</h1>
+      <p class="hero-sub">11,000 words across HSK 1–9 with Burmese, English, pinyin and example<br/>sentences. Books, plus a free flashcard app you can install on any phone.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="showPage('shopPage'); initShop();">Start Shopping →</button>
+        <button class="btn-outline" onclick="launchApp();">Try 300 HSK 1 words — free, no signup →</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num blue">11,000</span><span class="stat-label">Vocab Words</span></div>
+        <div class="stat"><span class="stat-num purple">33,000+</span><span class="stat-label">Sentences</span></div>
+        <div class="stat"><span class="stat-num teal">100%</span><span class="stat-label">Works Offline</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section class="section collections" id="collections">
+    <div class="container">
+      <h2 class="section-title">Our Collections</h2>
+      <p class="section-sub">Choose from our Myanmar HSK and HSK Myanmar grammar and<br/>vocabulary collections</p>
+      <div class="section-divider"></div>
+      <div class="cards-grid">
+        <div class="card card-pink">
+          <div class="card-icon-wrap pink">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e05c6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3 class="card-title">Madmi Flashcard</h3>
+          <p class="card-tagline">The best choice to remember the vocabulary</p>
+          <p class="card-meta">HSK 1–9 · 11,000 words · 2026 latest</p>
+          <p class="card-desc">Web app with native-voice audio, pinyin, Myanmar + English meanings, three example sentences per word, daily quizzes with XP and badges, and full offline mode after first load.</p>
+          <p class="card-meta2">HSK 1 free</p>
+          <p class="card-price-highlight">Premium HSK 2–9: 23,000 MMK · HSK 2–6 or HSK 7–9: 18,000 MMK</p>
+          <button class="btn-card-red" onclick="launchApp()">Open Madmi →</button>
+        </div>
+        <div class="card card-lavender">
+          <div class="card-icon-wrap lavender">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5b6af0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 class="card-title">HSK Grammar</h3>
+          <p class="card-levels">Levels 1-4</p>
+          <p class="card-price-normal">18,000 MMK each</p>
+          <p class="card-price-bundle">Bundle: 60,000 MMK</p>
+        </div>
+        <div class="card card-mint">
+          <div class="card-icon-wrap mint">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3 class="card-title">HSK Vocabulary</h3>
+          <p class="card-levels">Levels 1-6</p>
+          <p class="card-price-normal">9,000 MMK each</p>
+          <p class="card-price-old">54,000 MMK</p>
+          <p class="card-price-sale">40,000 MMK</p>
+          <ul class="card-checklist">
+            <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Myanmar &amp; English translations</li>
+            <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 3 example sentences per word</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section why-choose">
+    <div class="container-narrow">
+      <h2 class="section-title">Why Choose Our E-book?</h2>
+      <div class="section-divider"></div>
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="feature-icon-wrap blue-light">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b6af0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>For Burmese Learners</h4>
+            <p>Cultural contexts and linguistic nuances tailored specifically for Myanmar students.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap purple-light">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9b59b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Clear Explanations</h4>
+            <p>Complex grammar rules broken down into simple, manageable Burmese translations.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap teal-light">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>HSK 2026 Standards</h4>
+            <p>Aligned with the latest curriculum focusing on practical speaking patterns.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon-wrap yellow-light">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c4860a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Practical Exercises</h4>
+            <p>Each lesson includes curated exercises to reinforce learning instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO PURCHASE -->
+  <section class="section how-purchase">
+    <div class="container">
+      <h2 class="section-title">How to Purchase</h2>
+      <p class="section-sub">Follow these simple steps to get your HSK study materials</p>
+      <div class="section-divider"></div>
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-num step-blue">01</div>
+          <div class="step-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9b9fc8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+          <h4>Select Books</h4><p>Choose your desired HSK Grammar or Vocabulary books</p>
+        </div>
+        <div class="step-card"><div class="step-num step-purple">02</div>
+          <div class="step-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+          <h4>Make Payment</h4><p>Choose Myanmar KBZ Pay / Wave Pay or Thai bank transfer and pay the total amount</p>
+        </div>
+        <div class="step-card"><div class="step-num step-teal">03</div>
+          <div class="step-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5bc8b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <h4>Fill Order Form</h4><p>Complete the order form with your details and screenshot</p>
+        </div>
+        <div class="step-card"><div class="step-num step-green">04</div>
+          <div class="step-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6bcf9e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <h4>Receive Books</h4><p>Get your e-books via Telegram or Gmail within 24 hours</p>
+        </div>
+      </div>
+      <div class="purchase-cta">
+        <button class="btn-primary" onclick="showPage('shopPage'); initShop();">Start Shopping →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET APP -->
+  <section class="section get-app">
+    <div class="container">
+      <div class="app-badges">
+        <span class="app-badge-pill"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> MADMI</span>
+        <span class="app-badge-pill outline">FLASHCARD</span>
+      </div>
+      <h2 class="section-title">Get the Madmi app</h2>
+      <p class="section-sub">Install the flashcard app on your phone or desktop. Works fully offline once installed — all<br/>11,000 words available without an internet connection.</p>
+      <div class="app-features-row">
+        <span class="app-feat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#5b6af0" stroke-width="2.5"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/></svg> Works offline</span>
+        <span class="app-feat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> HSK 1 free</span>
+        <span class="app-feat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#e05c6b" stroke-width="2.5"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg> Syncs across devices</span>
+      </div>
+      <div class="app-install-grid">
+        <div class="qr-box">
+          <div class="qr-code">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="148" height="148">
+              <rect x="5" y="5" width="35" height="35" rx="3" fill="none" stroke="#1a3fff" stroke-width="3"/>
+              <rect x="12" y="12" width="21" height="21" rx="1" fill="#1a3fff"/>
+              <rect x="60" y="5" width="35" height="35" rx="3" fill="none" stroke="#1a3fff" stroke-width="3"/>
+              <rect x="67" y="12" width="21" height="21" rx="1" fill="#1a3fff"/>
+              <rect x="5" y="60" width="35" height="35" rx="3" fill="none" stroke="#1a3fff" stroke-width="3"/>
+              <rect x="12" y="67" width="21" height="21" rx="1" fill="#1a3fff"/>
+              <rect x="45" y="5" width="8" height="8" fill="#1a3fff"/><rect x="55" y="5" width="5" height="5" fill="#1a3fff"/>
+              <rect x="45" y="15" width="5" height="8" fill="#1a3fff"/><rect x="52" y="18" width="7" height="5" fill="#1a3fff"/>
+              <rect x="45" y="28" width="8" height="5" fill="#1a3fff"/><rect x="55" y="25" width="5" height="8" fill="#1a3fff"/>
+              <rect x="45" y="45" width="5" height="10" fill="#1a3fff"/><rect x="52" y="45" width="8" height="5" fill="#1a3fff"/>
+              <rect x="62" y="45" width="5" height="8" fill="#1a3fff"/><rect x="69" y="45" width="8" height="5" fill="#1a3fff"/>
+              <rect x="79" y="45" width="10" height="8" fill="#1a3fff"/><rect x="88" y="45" width="7" height="5" fill="#1a3fff"/>
+              <rect x="45" y="57" width="8" height="5" fill="#1a3fff"/><rect x="55" y="55" width="5" height="10" fill="#1a3fff"/>
+              <rect x="63" y="55" width="10" height="5" fill="#1a3fff"/><rect x="75" y="55" width="7" height="8" fill="#1a3fff"/>
+              <rect x="84" y="58" width="11" height="5" fill="#1a3fff"/>
+              <rect x="45" y="65" width="5" height="8" fill="#1a3fff"/><rect x="52" y="67" width="10" height="5" fill="#1a3fff"/>
+              <rect x="64" y="65" width="8" height="8" fill="#1a3fff"/><rect x="74" y="65" width="5" height="5" fill="#1a3fff"/>
+              <rect x="81" y="65" width="14" height="8" fill="#1a3fff"/>
+              <rect x="45" y="75" width="8" height="8" fill="#1a3fff"/><rect x="55" y="75" width="5" height="12" fill="#1a3fff"/>
+              <rect x="62" y="78" width="10" height="5" fill="#1a3fff"/><rect x="74" y="75" width="8" height="8" fill="#1a3fff"/>
+              <rect x="84" y="77" width="11" height="5" fill="#1a3fff"/>
+              <rect x="45" y="85" width="5" height="10" fill="#1a3fff"/><rect x="52" y="88" width="8" height="7" fill="#1a3fff"/>
+              <rect x="62" y="85" width="5" height="10" fill="#1a3fff"/><rect x="69" y="88" width="10" height="7" fill="#1a3fff"/>
+              <rect x="81" y="85" width="14" height="10" fill="#1a3fff"/>
+            </svg>
+          </div>
+          <p class="qr-label">Scan with your phone</p>
+          <p class="qr-sub">Or open the link below on the device you want to install on.</p>
+          <button class="btn-primary btn-sm" onclick="launchApp()">Open the flashcard app →</button>
+        </div>
+        <div class="install-list">
+          <div class="install-item">
+            <div class="install-icon purple-bg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c5fa0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div>
+              <h4>iPhone &amp; iPad</h4>
+              <p>Open the link in Safari → tap the Share button → tap "Add to Home Screen".</p>
+            </div>
+          </div>
+          <div class="install-item">
+            <div class="install-icon green-bg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2baa8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div>
+              <h4>Android</h4>
+              <p>Open the link in Chrome → tap the "Install app" banner, or open the menu and choose "Install app".</p>
+            </div>
+          </div>
+          <div class="install-item">
+            <div class="install-icon yellow-bg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c4860a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <div>
+              <h4>Mac, Windows, Linux</h4>
+              <p>Open the link in Chrome or Edge → click the install icon in the address bar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p>© 2026 HSK Grammar and Vocabulary. All rights reserved.</p>
+        <p class="footer-credit">by 双拱者</p>
+      </div>
+      <a href="#" class="footer-fb">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        Contact us on Facebook
+      </a>
+    </div>
+  </footer>
+</div><!-- /homePage -->
+
+
+<!-- ============================================================
+     SHOP PAGE
+============================================================ -->
+<div class="page-section" id="shopPage">
+  <div class="page-header">
+    <a class="back-link" onclick="showPage('homePage'); return false;">← Back</a>
+    <h1 class="page-title">Select Your Product</h1>
+  </div>
+
+  <!-- Product tabs -->
+  <div style="padding:0 24px; max-width:1100px; margin:0 auto 24px;">
+    <div class="product-tabs" style="max-width:none;">
+      <button class="product-tab active flashcard" data-product="flashcard">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Madmi ဖတ်ရှု Flashcard
+      </button>
+      <button class="product-tab grammar" data-product="grammar">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        HSK Grammar
+      </button>
+      <button class="product-tab vocab" data-product="vocab">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        HSK Vocabulary
+      </button>
+    </div>
+  </div>
+
+  <div class="shop-content" style="display:grid; grid-template-columns:1fr 380px; gap:24px; align-items:start;">
+    <!-- Left: product content -->
+    <div id="shopProductContent"></div>
+
+    <!-- Right: Cart -->
+    <div class="cart-section" style="position:sticky;top:80px;">
+      <div class="cart-header">
+        <span class="cart-title">Your Cart</span>
+        <button class="cart-clear" onclick="clearCart()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+          Clear
+        </button>
+      </div>
+      <div id="cartItems"><div class="cart-empty">Your cart is empty</div></div>
+      <div class="cart-total-row">
+        <span class="cart-items-count" id="cartCount">0 items selected</span>
+        <div class="cart-total">
+          <div class="cart-total-main" id="cartTotal">Total: 0 MMK</div>
+          <div class="cart-total-sub" id="cartTotalThb"></div>
+        </div>
+      </div>
+      <button class="btn-proceed" id="proceedBtn" onclick="goToPayment()" disabled>Proceed to Payment</button>
+    </div>
+  </div>
+</div><!-- /shopPage -->
+
+
+<!-- ============================================================
+     PAYMENT PAGE
+============================================================ -->
+<div class="page-section" id="paymentPage">
+  <div class="payment-wrap">
+    <a class="back-link" onclick="showPage('shopPage'); return false;">← Back to Selection</a>
+    <h1 class="page-title">Payment Instructions</h1>
+
+    <!-- Order Summary -->
+    <div class="payment-card">
+      <h3 class="payment-section-title">Order Summary</h3>
+      <div id="paymentOrderItems"></div>
+      <div class="total-row">
+        <span class="total-label">Total</span>
+        <div>
+          <div class="total-amount" id="paymentTotal">0 MMK</div>
+          <div class="total-amount-sub" id="paymentTotalThb">0 THB</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Referral Code -->
+    <div class="payment-card">
+      <h3 class="payment-section-title">Referral Code</h3>
+      <div class="referral-row">
+        <input class="referral-input" type="text" placeholder="Enter referral code" id="referralInput"/>
+        <button class="btn-apply" onclick="applyReferral()">Apply</button>
+        <button class="btn-clear-ref" onclick="clearReferral()">Clear</button>
+      </div>
+    </div>
+
+    <!-- Payment Method -->
+    <div class="payment-card">
+      <h3 class="payment-section-title">Choose Payment Method</h3>
+      <div class="payment-methods-grid">
+        <div class="payment-method-card selected" data-method="myanmar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b6af0" stroke-width="2" style="margin-bottom:8px"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          <h4>Myanmar Bank Transfer</h4>
+          <p>KBZ Pay or Wave Pay payment in MMK</p>
+          <div class="method-price" id="myanmarPrice">9,000 MMK</div>
+        </div>
+        <div class="payment-method-card" data-method="thai">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" style="margin-bottom:8px"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <h4>Thai Bank Transfer</h4>
+          <p>KTB Krungthai transfer in THB</p>
+          <div class="method-price" id="thaiPrice">75 THB</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Myanmar App Selection -->
+    <div class="payment-card" id="myanmarAppsSection">
+      <h3 class="payment-section-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:6px"><rect x="5" y="2" width="14" height="20" rx="2"/></svg>
+        Choose Myanmar Payment App
+      </h3>
+      <div class="app-methods-grid">
+        <div class="app-method-card" data-app="kbz" onclick="selectAppMethod('kbz')">
+          <div class="app-method-icon kbz">KBZ</div>
+          <div>
+            <div class="app-method-name">KBZ Pay</div>
+            <div class="app-method-desc">Pay using the number below</div>
+          </div>
+        </div>
+        <div class="app-method-card selected" data-app="wave" onclick="selectAppMethod('wave')">
+          <div class="app-method-icon wave">🌊</div>
+          <div>
+            <div class="app-method-name">Wave Pay</div>
+            <div class="app-method-desc">Pay by Wave QR or number</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave Pay QR -->
+      <div class="wave-pay-qr" id="wavePaySection">
+        <div class="wave-pay-qr-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h1v1H9z" fill="#d97706"/><path d="M14 9h1v1h-1z" fill="#d97706"/><path d="M9 14h1v1H9z" fill="#d97706"/><path d="M14 14h6v1h-6z" fill="#d97706"/></svg>
+          Wave Pay QR Code
+        </div>
+        <!-- QR code visual -->
+        <div style="background:#fff;border:3px solid #fbbf24;border-radius:12px;padding:16px;width:fit-content;margin:0 auto 16px;">
+          <svg viewBox="0 0 100 100" width="140" height="140" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="5" width="35" height="35" rx="3" fill="none" stroke="#111" stroke-width="3"/>
+            <rect x="12" y="12" width="21" height="21" rx="1" fill="#111"/>
+            <rect x="60" y="5" width="35" height="35" rx="3" fill="none" stroke="#111" stroke-width="3"/>
+            <rect x="67" y="12" width="21" height="21" rx="1" fill="#111"/>
+            <rect x="5" y="60" width="35" height="35" rx="3" fill="none" stroke="#111" stroke-width="3"/>
+            <rect x="12" y="67" width="21" height="21" rx="1" fill="#111"/>
+            <rect x="45" y="8" width="8" height="6" fill="#111"/><rect x="55" y="8" width="5" height="4" fill="#111"/>
+            <rect x="45" y="18" width="5" height="8" fill="#111"/><rect x="52" y="16" width="7" height="5" fill="#111"/>
+            <rect x="47" y="45" width="5" height="10" fill="#111"/><rect x="53" y="48" width="8" height="5" fill="#111"/>
+            <rect x="63" y="45" width="5" height="8" fill="#111"/><rect x="70" y="45" width="8" height="5" fill="#111"/>
+            <rect x="80" y="47" width="10" height="8" fill="#111"/><rect x="88" y="46" width="7" height="5" fill="#111"/>
+            <rect x="47" y="57" width="8" height="5" fill="#111"/><rect x="57" y="56" width="5" height="10" fill="#111"/>
+            <rect x="64" y="56" width="10" height="5" fill="#111"/><rect x="76" y="55" width="7" height="8" fill="#111"/>
+            <rect x="47" y="65" width="5" height="8" fill="#111"/><rect x="54" y="67" width="10" height="5" fill="#111"/>
+            <rect x="66" y="65" width="8" height="8" fill="#111"/><rect x="76" y="65" width="5" height="5" fill="#111"/>
+            <rect x="83" y="66" width="12" height="8" fill="#111"/>
+            <rect x="47" y="77" width="8" height="8" fill="#111"/><rect x="57" y="76" width="5" height="12" fill="#111"/>
+            <rect x="64" y="78" width="10" height="5" fill="#111"/><rect x="76" y="77" width="8" height="8" fill="#111"/>
+            <rect x="47" y="87" width="5" height="8" fill="#111"/><rect x="54" y="89" width="8" height="6" fill="#111"/>
+            <rect x="64" y="87" width="5" height="8" fill="#111"/><rect x="71" y="90" width="10" height="5" fill="#111"/>
+            <rect x="83" y="87" width="12" height="8" fill="#111"/>
+          </svg>
+        </div>
+
+        <div class="wave-pay-details">
+          <div class="wave-logo">🌊</div>
+          <div class="wave-info">
+            <h4>Wave Pay</h4>
+            <div class="phone">09896179787</div>
+            <div class="account-name">Account Name: Sai Tom Kham</div>
+            <div class="wave-note">This Wave Pay QR and number belong to Sai Tom Kham.</div>
+          </div>
+          <button class="btn-copy-number" onclick="copyNumber()">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy Number
+          </button>
+        </div>
+        <div class="amount-due-box">
+          <span class="amount-due-label">Amount Due</span>
+          <div>
+            <div class="amount-due-value" id="amountDue">9,000 MMK</div>
+            <div class="amount-due-sub" id="amountDueThb">75 THB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment Steps -->
+    <div class="payment-card">
+      <h3 class="payment-section-title">Payment Steps</h3>
+      <ol class="payment-steps-list">
+        <li class="payment-step-item"><div class="payment-step-num">1</div> Open Wave Pay and scan the QR code or use the phone number below</li>
+        <li class="payment-step-item"><div class="payment-step-num">2</div> Enter the total amount in MMK</li>
+        <li class="payment-step-item"><div class="payment-step-num">3</div> Send the payment to Sai Tom Kham</li>
+        <li class="payment-step-item"><div class="payment-step-num">4</div> Save a screenshot of your Wave Pay receipt</li>
+        <li class="payment-step-item"><div class="payment-step-num">5</div> Continue to the order form and upload the screenshot</li>
+      </ol>
+      <div class="need-help">
+        <p>❓ Need help? Contact us on Facebook</p>
+        <a href="#"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Facebook</a>
+      </div>
+    </div>
+
+    <!-- After Payment -->
+    <div class="after-payment-box">
+      <h4>After Payment</h4>
+      <p>Click below to fill the order form with your payment screenshot</p>
+      <button class="btn-completed" onclick="showToast('Order form submitted! You will receive your e-books within 24 hours.')">I've Paid, Complete Order ›</button>
+    </div>
+  </div>
+</div><!-- /paymentPage -->
+
+
+<!-- ============================================================
+     APP PAGE (PWA Flashcard)
+============================================================ -->
+<div class="page-section" id="appPage">
+  <div class="app-wrapper">
+
+    <!-- HOME SCREEN -->
+    <div class="app-screen active" id="appScreen-home">
+      <div class="app-home">
+        <div class="app-greeting-row">
+          <div>
+            <div class="app-greeting-sub">Good evening</div>
+            <div class="app-greeting-name">你好, nico lock!</div>
+          </div>
+          <div class="app-avatar">NL</div>
+        </div>
+
+        <div class="app-install-banner">
+          <div class="app-install-banner-label">MADMI APP</div>
+          <h3>Install on your device</h3>
+          <p>One tap to install — get offline study, full-screen mode, and a home-screen icon.</p>
+          <div class="app-banner-btns">
+            <button class="btn-banner-white">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Install app
+            </button>
+            <button class="btn-banner-ghost">Not now</button>
+          </div>
+          <div class="app-install-banner-bg">字</div>
+        </div>
+
+        <div class="app-goal-card">
+          <div class="app-goal-label">Today's Goal</div>
+          <div class="app-goal-row">
+            <div style="display:flex;align-items:baseline;gap:6px">
+              <span class="app-goal-num" id="goalNum">0</span>
+              <span class="app-goal-denom">/ 20 words</span>
+            </div>
+            <div class="goal-ring">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+          </div>
+          <div class="goal-bar"><div class="goal-bar-fill" id="goalBar" style="width:0%"></div></div>
+          <div class="goal-pct" id="goalPct">0% Completed</div>
+        </div>
+
+        <div class="app-start-banner" onclick="switchAppScreen('levels')">
+          <div class="app-start-banner-tag">11000 words · 9 levels</div>
+          <h3>Start Learning</h3>
+          <p>Pick an HSK level to begin</p>
+          <div class="app-start-continue">
+            <div>
+              <div class="app-continue-label">Continue</div>
+              <div class="app-continue-text">Choose your level</div>
+            </div>
+            <button class="btn-continue-arr">→</button>
+          </div>
+          <div class="app-start-banner-bg">学</div>
+        </div>
+      </div>
+      <!-- bottom nav -->
+      <nav class="bottom-nav">
+        <button class="bnav-item active" data-screen="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</button>
+        <button class="bnav-item" data-screen="levels"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Levels</button>
+        <button class="bnav-item" data-screen="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved</button>
+        <button class="bnav-item" data-screen="progress"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Progress</button>
+        <button class="bnav-item" data-screen="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button>
+      </nav>
+    </div>
+
+    <!-- LEVELS SCREEN -->
+    <div class="app-screen" id="appScreen-levels">
+      <div class="app-topbar">
+        <button class="app-back" onclick="switchAppScreen('home')">← </button>
+        <h2>Levels</h2>
+        <div style="width:40px"></div>
+      </div>
+      <div class="app-levels" id="levelsList"></div>
+      <nav class="bottom-nav">
+        <button class="bnav-item" data-screen="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</button>
+        <button class="bnav-item active" data-screen="levels"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Levels</button>
+        <button class="bnav-item" data-screen="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved</button>
+        <button class="bnav-item" data-screen="progress"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Progress</button>
+        <button class="bnav-item" data-screen="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button>
+      </nav>
+    </div>
+
+    <!-- LEVEL DETAIL SCREEN -->
+    <div class="app-screen" id="appScreen-levelDetail">
+      <div class="app-topbar">
+        <button class="app-back" onclick="switchAppScreen('levels')">←</button>
+        <h2 id="levelDetailTitle">HSK 1</h2>
+        <div style="width:40px"></div>
+      </div>
+      <div class="app-level-detail">
+        <div class="level-detail-banner">
+          <div class="level-detail-tag">BEGINNER</div>
+          <div class="level-detail-title">HSK 1</div>
+          <div class="level-detail-sub">300 vocabulary words</div>
+          <div class="level-detail-bar"><div class="level-detail-bar-fill" style="width:100%"></div></div>
+          <div class="level-detail-mastered">300 mastered</div>
+        </div>
+
+        <div class="study-modes-grid">
+          <button class="study-mode-btn" onclick="startFlashcards(state.currentLevel)">
+            <div class="study-mode-icon blue-light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <div><div class="study-mode-label">Study All</div><div class="study-mode-sub">300 words</div></div>
+          </button>
+          <button class="study-mode-btn" onclick="startFlashcards(state.currentLevel)">
+            <div class="study-mode-icon yellow-light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <div><div class="study-mode-label">New Words</div><div class="study-mode-sub">0 remaining</div></div>
+          </button>
+          <button class="study-mode-btn" onclick="startFlashcards(state.currentLevel)">
+            <div class="study-mode-icon red-light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e05c6b" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div>
+            <div><div class="study-mode-label">Review</div><div class="study-mode-sub">marked to review</div></div>
+          </button>
+          <button class="study-mode-btn" onclick="switchAppScreen('saved')">
+            <div class="study-mode-icon purple-light"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <div><div class="study-mode-label">Saved</div><div class="study-mode-sub">0 bookmarked</div></div>
+          </button>
+        </div>
+
+        <div style="background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.04)">
+          <div class="browse-header">
+            <h4>Browse Words</h4>
+            <input class="search-input" type="text" placeholder="Search..."/>
+          </div>
+          <div class="word-list" id="levelWordList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FLASHCARD SCREEN -->
+    <div class="app-screen" id="appScreen-flashcard">
+      <div class="app-flashcard-screen">
+        <div class="flashcard-topbar">
+          <button class="app-back" onclick="switchAppScreen('levelDetail')">←</button>
+          <span class="flashcard-title">HSK 1 · All</span>
+          <div class="flashcard-icons">
+            <button class="flashcard-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            <button class="flashcard-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:0 2px">
+          <span class="progress-label">PROGRESS</span>
+          <span class="progress-count" id="flashcardProgressCount">1/300</span>
+        </div>
+        <div class="flashcard-progress-bar"><div class="flashcard-progress-fill" id="flashcardProgressFill" style="width:0.3%"></div></div>
+
+        <div class="flashcard-card-wrap" onclick="flipCard()">
+          <div class="flashcard-card" id="flashcardCard">
+            <div class="flashcard-front" id="flashcardFront">
+              <span class="flashcard-tag">HSK 1 · #1</span>
+              <div class="flashcard-char">爱</div>
+              <div class="flashcard-pinyin">ài</div>
+              <button class="flashcard-audio-btn" onclick="event.stopPropagation()">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+              </button>
+            </div>
+            <div class="flashcard-back" id="flashcardBack">
+              <span class="flashcard-tag">HSK 1 · #1</span>
+              <div class="flashcard-char">爱</div>
+              <div class="flashcard-pinyin">ài</div>
+              <div class="flashcard-meaning">love; like</div>
+              <div class="flashcard-burmese">ချစ်သည် / ဝါသနာပါသည်</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="flashcard-tap-hint">TAP CARD TO REVEAL</p>
+
+        <div class="flashcard-actions">
+          <button class="flashcard-action-btn wrong" onclick="nextCard(false)">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <button class="flashcard-action-btn skip" onclick="skipCard()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+          </button>
+          <button class="flashcard-action-btn correct" onclick="nextCard(true)">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SAVED SCREEN -->
+    <div class="app-screen" id="appScreen-saved">
+      <div class="app-topbar">
+        <button class="app-back" onclick="switchAppScreen('home')">←</button>
+        <h2>Saved Words</h2>
+        <div style="width:40px"></div>
+      </div>
+      <div class="app-saved">
+        <div class="saved-empty-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="saved-empty">
+          <h3>No saved words yet</h3>
+          <p>Tap the bookmark icon while studying any flashcard to save it here.</p>
+          <button class="btn-start-study" onclick="switchAppScreen('levels')">Start Studying</button>
+        </div>
+      </div>
+      <nav class="bottom-nav">
+        <button class="bnav-item" data-screen="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</button>
+        <button class="bnav-item" data-screen="levels"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Levels</button>
+        <button class="bnav-item active" data-screen="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d3be8" stroke-width="2.5"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved</button>
+        <button class="bnav-item" data-screen="progress"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Progress</button>
+        <button class="bnav-item" data-screen="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button>
+      </nav>
+    </div>
+
+    <!-- PROGRESS SCREEN -->
+    <div class="app-screen" id="appScreen-progress">
+      <div class="app-topbar">
+        <button class="app-back" onclick="switchAppScreen('home')">←</button>
+        <h2>Your Progress</h2>
+        <div style="width:40px"></div>
+      </div>
+      <div class="app-progress">
+        <div class="progress-summary-card">
+          <div class="progress-ring-wrap">
+            <svg class="progress-ring-svg" width="90" height="90" viewBox="0 0 90 90">
+              <circle class="progress-ring-bg" cx="45" cy="45" r="35"/>
+              <circle class="progress-ring-fill" id="progressRingFill" cx="45" cy="45" r="35" style="stroke-dasharray:220;stroke-dashoffset:213;"/>
+            </svg>
+            <div class="progress-ring-text">
+              <span class="progress-ring-pct" id="progressRingPct">3%</span>
+              <span class="progress-ring-label">MASTERED</span>
+            </div>
+          </div>
+          <div class="progress-details">
+            <h4>Total mastered</h4>
+            <div class="progress-big-num" id="progressMasteredNum">300 <span>/ 11,000</span></div>
+            <div class="progress-pills">
+              <span class="progress-pill saved">0 saved</span>
+              <span class="progress-pill review">0 to review</span>
+            </div>
+          </div>
+        </div>
+        <div class="per-level-title">Per Level</div>
+        <div id="progressLevelList" style="display:flex;flex-direction:column;gap:10px"></div>
+      </div>
+      <nav class="bottom-nav">
+        <button class="bnav-item" data-screen="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</button>
+        <button class="bnav-item" data-screen="levels"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Levels</button>
+        <button class="bnav-item" data-screen="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved</button>
+        <button class="bnav-item active" data-screen="progress"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d3be8" stroke-width="2.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Progress</button>
+        <button class="bnav-item" data-screen="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button>
+      </nav>
+    </div>
+
+    <!-- SETTINGS SCREEN -->
+    <div class="app-screen" id="appScreen-settings">
+      <div class="app-topbar">
+        <button class="app-back" onclick="switchAppScreen('home')">←</button>
+        <h2>Settings</h2>
+        <div style="width:40px"></div>
+      </div>
+      <div class="app-settings">
+        <!-- Account -->
+        <div class="settings-card">
+          <div class="settings-account-row">
+            <div class="settings-avatar">NL</div>
+            <div class="settings-account-info">
+              <h4>Account</h4>
+              <p>nlock098@gmail.com</p>
+            </div>
+            <button class="btn-manage">Manage</button>
+          </div>
+          <div class="settings-session">
+            <h4>nico lock</h4>
+            <p>Supabase session on this device</p>
+            <div class="session-pills">
+              <span class="session-pill saved">0 saved</span>
+              <span class="session-pill review">0 review</span>
+            </div>
+          </div>
+          <button class="btn-sign-out">Sign out</button>
+        </div>
+
+        <!-- Install banner -->
+        <div class="app-install-banner" style="border-radius:16px">
+          <div class="app-install-banner-label">MADMI APP</div>
+          <h3>Install on your device</h3>
+          <p>One tap to install — get offline study, full-screen mode, and a home-screen icon.</p>
+          <div class="app-banner-btns">
+            <button class="btn-banner-white"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Install app</button>
+            <button class="btn-banner-ghost">Not now</button>
+          </div>
+          <div class="app-install-banner-bg">字</div>
+        </div>
+
+        <!-- Display -->
+        <div class="settings-card">
+          <div class="settings-card-title">Display</div>
+          <div class="settings-row">
+            <div class="settings-row-label">
+              <h4>Show pinyin</h4>
+              <p>Show or hide pinyin everywhere in the app.</p>
+            </div>
+            <div class="toggle-switch" id="pinyinToggle"></div>
+          </div>
+
+          <div style="padding:10px 0 4px"><h4 style="font-size:14px;font-weight:700;color:#1e1b4b;margin-bottom:4px">Translation Language</h4><p style="font-size:12px;color:#6b7280;margin-bottom:12px">Choose English, Myanmar, or both for meanings and examples.</p></div>
+          <div class="settings-option-row">
+            <div class="option-pill" data-lang="en">English <span class="option-pill-tag">EN</span></div>
+            <div class="option-pill" data-lang="my">Burmese <span class="option-pill-tag">MY</span></div>
+            <div class="option-pill selected" data-lang="both">Both <svg class="option-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+          </div>
+
+          <div style="padding:10px 0 4px"><h4 style="font-size:14px;font-weight:700;color:#1e1b4b;margin-bottom:4px">Chinese Characters</h4><p style="font-size:12px;color:#6b7280;margin-bottom:12px">Show Simplified (mainland China, default) or Traditional (Taiwan, Hong Kong) characters.</p></div>
+          <div class="settings-option-row">
+            <div class="option-pill selected" data-chars="simplified">Simplified <svg class="option-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="option-pill" data-chars="traditional">Traditional <span class="option-pill-tag">繁體</span></div>
+          </div>
+        </div>
+
+        <!-- Offline Audio -->
+        <div class="settings-card">
+          <div class="offline-header">
+            <h4>Offline audio</h4>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M8 17a5 5 0 0 1-.916-9.916 5.002 5.002 0 0 1 9.832 0A5 5 0 0 1 16 17h-8z"/><polyline points="12 12 12 20"/><polyline points="9 17 12 20 15 17"/></svg>
+          </div>
+          <p class="offline-sub">Save pronunciation files to your device so they play without internet. Each file is small (~18 KB).</p>
+          <p class="offline-usage">Using 7 MB of ~10247 MB available on this device</p>
+          <div class="offline-btns">
+            <button class="btn-download-all"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download all audios</button>
+            <button class="btn-by-level"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> By Level ▾</button>
+          </div>
+        </div>
+
+        <!-- Data -->
+        <div class="settings-card data-card">
+          <div class="settings-card-title">Data</div>
+          <p style="font-size:13px;color:#6b7280">Reset your progress, saved words, streaks and history.</p>
+          <button class="btn-reset-data" onclick="showToast('Are you sure? This cannot be undone.')">Reset all data</button>
+        </div>
+
+        <div class="settings-footer">
+          Built from HSK 1–9 vocabulary by 观棋者 · 300 mastered<br/>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <nav class="bottom-nav">
+        <button class="bnav-item" data-screen="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</button>
+        <button class="bnav-item" data-screen="levels"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Levels</button>
+        <button class="bnav-item" data-screen="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Saved</button>
+        <button class="bnav-item" data-screen="progress"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Progress</button>
+        <button class="bnav-item active" data-screen="settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2d3be8" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button>
+      </nav>
+    </div>
+
+  </div><!-- /app-wrapper -->
+</div><!-- /appPage -->
+
+
+<!-- AUTH MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" data-close-modal>✕</button>
+    <div class="modal-badge-row"><span class="modal-offline-badge">Ready to use offline</span></div>
+    <div class="modal-tabs">
+      <button class="modal-tab active" data-tab="signin">Sign In</button>
+      <button class="modal-tab" data-tab="create">Create</button>
+    </div>
+
+    <!-- Sign In -->
+    <div class="modal-form" id="signinForm">
+      <div class="form-group"><label>EMAIL</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><input type="email" placeholder="learner@example.com"/></div>
+      </div>
+      <div class="form-group"><label>PASSWORD</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><input type="password" placeholder="Enter your password"/><button class="eye-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+      </div>
+      <div class="form-keep"><div><strong>Keep me signed in</strong><p>Stay signed in on this device.</p></div><div class="toggle" id="toggleKeep">On</div></div>
+      <button class="btn-primary btn-full">Sign In</button>
+      <div class="divider-or"><span>OR</span></div>
+      <button class="btn-google"><svg width="17" height="17" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.08 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-3.59-13.46-8.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg> Continue with Google</button>
+      <p class="modal-footer-link">Don't have an account? <a href="#" id="switchToCreate">Create</a></p>
+    </div>
+
+    <!-- Create -->
+    <div class="modal-form hidden" id="createForm">
+      <div class="form-group"><label>DISPLAY NAME</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg><input type="text" placeholder="Your study name"/></div>
+      </div>
+      <div class="form-group"><label>EMAIL</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><input type="email" placeholder="learner@example.com"/></div>
+      </div>
+      <div class="form-group"><label>PASSWORD</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><input type="password" placeholder="Create a password"/><button class="eye-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+      </div>
+      <div class="form-group"><label>CONFIRM PASSWORD</label>
+        <div class="input-wrap"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><input type="password" placeholder="Re-enter your password"/></div>
+      </div>
+      <div class="form-keep"><div><strong>Keep me signed in</strong><p>Stay signed in on this device.</p></div><div class="toggle" id="toggleKeep2">On</div></div>
+      <button class="btn-primary btn-full">Create Account</button>
+      <div class="divider-or"><span>OR</span></div>
+      <button class="btn-google"><svg width="17" height="17" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.08 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-3.59-13.46-8.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg> Continue with Google</button>
+      <p class="modal-footer-link">Already have an account? <a href="#" id="switchToSignin">Sign in</a></p>
+      <p class="modal-skip"><a href="#" data-close-modal>Skip for now</a></p>
+    </div>
+  </div>
+</div>
+
+<style>
+.page-section { display: none; }
+.page-section.active { display: block; }
+
+/* Shop page grid fix on mobile */
+@media (max-width: 900px) {
+  #shopPage .shop-content { grid-template-columns: 1fr !important; }
+}
+</style>
+
+<script src="js/main.js"></script>
+<script>
+// Additional inline functions referenced in HTML
+function goToPayment() {
+  if (state.cart.length === 0) return;
+  showPage('paymentPage');
+  initPayment();
+  // Update amount due
+  const total = state.cart.reduce((s, i) => s + i.price, 0);
+  const totalThb = state.cart.reduce((s, i) => s + i.thb, 0);
+  const el = document.getElementById('amountDue');
+  const elThb = document.getElementById('amountDueThb');
+  if (el) el.textContent = total.toLocaleString() + ' MMK';
+  if (elThb) elThb.textContent = totalThb + ' THB';
+}
+
+function selectAppMethod(method) {
+  state.activeAppMethod = method;
+  document.querySelectorAll('.app-method-card').forEach(c => c.classList.remove('selected'));
+  document.querySelector(`[data-app="${method}"]`)?.classList.add('selected');
+  const waveSection = document.getElementById('wavePaySection');
+  if (waveSection) waveSection.style.display = method === 'wave' ? 'block' : 'none';
+}
+
+function applyReferral() {
+  const val = document.getElementById('referralInput')?.value;
+  if (val) showToast('Referral code applied: ' + val);
+  else showToast('Please enter a referral code');
+}
+
+function clearReferral() {
+  const el = document.getElementById('referralInput');
+  if (el) el.value = '';
+}
+
+function copyNumber() {
+  navigator.clipboard?.writeText('09896179787').then(() => showToast('📋 Number copied!')).catch(() => showToast('📋 09896179787'));
+}
+</script>
+</body>
+</html>
